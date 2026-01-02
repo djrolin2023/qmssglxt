@@ -222,7 +222,7 @@ A: 从备份恢复数据库文件，或删除 `db/qm_dormitory.db` 文件后重�
 
 Copyright © 2025 乾明工作室. All Rights Reserved.
 
-本软件为商业软件，未经授权不得用于商业用途。
+未经授权不得用于商业用途。
 
 ---
 
